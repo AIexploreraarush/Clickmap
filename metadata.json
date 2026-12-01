@@ -1,0 +1,5 @@
+{
+  "name": "Interactive India Map",
+  "description": "An interactive map of India where you can select states, view a list of selections, and manage them with long-press to delete.",
+  "requestFramePermissions": []
+}
